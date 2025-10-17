@@ -1,0 +1,71 @@
+/* Product details modal overlay */
+.pd-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 24, 32, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 20px;
+}
+
+/* modal card */
+.pd-modal {
+  width: 880px;
+  max-width: 95%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* modal header */
+.pd-modal-header {
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+
+/* modal body */
+.pd-modal-body {
+  background: #fff;
+}
+.featured-img{
+   width: 100%;
+  height: 360px;
+  background-size: cover;
+  background-position: center;
+}
+/* main image */
+.pd-main-image {
+  width: 100%;
+  height: 360px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+/* thumbs */
+.pd-thumbs {
+  overflow-x: auto;
+}
+.pd-thumb {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.9;
+  border: 2px solid transparent;
+}
+.pd-thumb.active {
+  border-color: #0d6efd;
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pd-modal { width: 100%; max-height: 92%; overflow-y: auto; }
+  .pd-main-image { height: 220px; }
+}

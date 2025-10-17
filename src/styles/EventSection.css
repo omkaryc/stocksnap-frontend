@@ -1,0 +1,105 @@
+:root {
+    --whitecol: white;
+    --btn1col: #4125DD;
+    --blackcol: black;
+    --btn2col: #ff007a;
+    --back1col: #f8f9fa;
+    --buttoncol: #ff4747;
+    --graycol: gray;
+    --strokecol:#ddd;
+}
+
+.event h3 {
+    margin-left: -170px;
+        color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: var(--strokecol);
+    font-size: 20vh;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.event img {
+    width: 100%;
+}
+
+.event .image1 {
+    width: 70%;
+    background-image: url("https://demo.gethugothemes.com/vixcon/site/images/about/h1-gallery-img-7.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+}
+
+.event .image2 {
+    padding: 15px;
+    background-color: var(--whitecol);
+    width: 70%;
+
+    margin: -239px 0px 0px 104px;
+
+}
+.event h4{
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+.event .btn {
+width: 210px;
+    background-color: var(--btn2col);
+    box-shadow: 2px 2px 4px var(--blackcol);
+}
+
+.event .btn:hover {
+    border: none;
+    background-color: var(--blackcol);
+    color: var(--whitecol);
+}
+.ticket h4 {
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+.ticket span {
+    color: var(--btn2col);
+}
+.content span{
+    color: var(--btn2col);
+
+}
+
+.mcontent{
+ 
+    background-color: var(--back1col);
+    box-shadow: 2px 2px 4px var(--blackcol);
+    padding: 40px;
+
+}
+
+.shadowclass{
+    /* border: 1px solid red; */
+box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+@media (min-width: 320px) and (max-width: 1024px){
+  
+ 
+
+
+  .event h3 {
+     margin-left: 1px;
+        color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: var(--strokecol);
+    font-size: 18vh;
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1;
+  }
+  /* .content{
+    font-size: 2rem;
+  } */
+   .ticket h4 {
+    font-size: 3.4rem;
+    font-weight: bold;
+}
+}

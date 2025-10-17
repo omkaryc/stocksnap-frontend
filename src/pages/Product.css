@@ -1,0 +1,99 @@
+/* Base Font and General Styles */
+:root {
+  /* Creamy Yellow Background Color from the image */
+  --primary-bg-color: #fcf8e3; 
+  --button-bg-color: #000;
+  --serif-font: 'Playfair Display', Georgia, serif; 
+  --sans-font: 'Arial', sans-serif;
+}
+
+/* ----------------- Container and Wrapper ----------------- */
+
+/* .hero-container {
+  max-width: 1400px; 
+  margin: 0 auto;
+} */
+
+.hero-content-wrapper {
+  background-color: var(--primary-bg-color); 
+  min-height: 400px; 
+  /* overflow: hidden;  */
+}
+
+/* ----------------- Model Area (Custom Positioning) ----------------- */
+
+.hero-model-area {
+  left: 0;
+  bottom: 0;
+  width: 50%; 
+  display: flex;
+  align-items: flex-end;
+  /* FIX: Increase parent's z-index to stack above the text area (z-index: 4) */
+  /* z-index: 10;  */
+}
+
+.model-image-placeholder {
+    /* Set height > 100% to allow the model to visually overflow the bottom */
+    height: 120%; 
+    /* The model's position logic is now centered on this container */
+    margin-left: 0; 
+}
+
+.model-image {
+    /* Ensures the image fills its container while maintaining aspect ratio */
+    position: relative;
+    /* Corrected to achieve the visual placement from the image */
+    left: 280px; /* Reduced to avoid pushing the image too far right */
+    top: -50px; /* Adjusted to pull the model up/down */
+    
+    /* This z-index is only necessary to stack above the background-text */
+    z-index: 5; 
+    
+    /* Retain original proportional size */
+    height: 500px; /* Changed to 100% to fill the 120% tall placeholder */
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Background "MANN" Vertical Text */
+
+
+
+
+.hero-title {
+  font-family: var(--serif-font);
+  font-size: 3rem; 
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-family: var(--sans-font);
+}
+
+.hero-shop-button {
+  padding: 15px 35px;
+  border-radius: 0; 
+}
+
+/* ----------------- Product Decorations (Custom Positioning) ----------------- */
+
+.hero-product-decorations {
+  z-index: 1; /* Lowest z-index, as they are background elements */
+  pointer-events: none; 
+}
+
+.shoe-decoration {
+  top: 50px; 
+  right: 50px; 
+  width: 150px; 
+  opacity: 0.4; 
+}
+
+.clothes-decoration {
+  bottom: 50px; 
+  right: 50px; 
+  width: 120px; 
+  opacity: 0.9;
+}
